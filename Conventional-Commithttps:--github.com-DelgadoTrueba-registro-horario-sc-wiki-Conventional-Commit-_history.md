@@ -25,5 +25,43 @@ No seguir un estándar a la hora de escribir los mensajes de un commit es un pro
 
 Por otro lado seguir un estándar a la hora de describir un commit es muy útil tanto para las personas como para las máquinas. Si los commits siempre van a estar descritos de forma estandarizada, se pueden generar herramientas que automaticen acciones basándose en la estructura de los commits. Como por ejemplo herramientas de análisis del histórico de cambios, cambios automáticos en ficheros control de versiones, etc.
 
-### Para evitar estos problemas se ha propuesto utilizar el estándar de conventional commits:
- 
+### Para evitar estos problemas se ha propuesto utilizar el estándar de conventional commits.
+
+https://www.conventionalcommits.org/en/v1.0.0/
+
+Todos los commit deben de adaptarse a la siguiente estructura:
+
+```
+<type>[optional scope]: <description>
+<BLANK LINE>
+[optional body]
+<BLANK LINE>
+[optional footer(s)]
+```
+
+### Type
+
+Debe ser uno de los siguientes:
+* ci: Representa un cambio en los archivos de configuración de CI
+* docs: Representa una incorporación de documentación
+* feat: Representa una nueva característica
+* fix: Representa una corrección de un bug
+* perf: Representa un cambio que mejora el rendimiento
+* refactor: Representa un cambio que no corrige un error ni agrega una función
+* styles: Representa un cambiosque no afectan el significado del código (espacios en blanco, formato, ... )
+* test: Representa un cambio que añade o corrige un test
+
+ ### Scope
+
+El alcance debe ser el nombre del paquete o conjunto del clases afectadas
+
+### Description
+
+Resumen descriptivo de los cambios realizados
+
+### Body
+El cuerpo debe incluir la motivación para realizar el cambios y un resumen de los cambios realizados
+
+### Footer
+El pie de página debe contener la referencia a al issue de github.
+También debe añadir información detallada de cualquier cambio que rompa la retro compatibilidad con versiones anteriores(BREAKING-CHANGE).
