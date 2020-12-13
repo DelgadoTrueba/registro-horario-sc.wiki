@@ -21,7 +21,9 @@ Trabajar con git nos permite registrar todos y cada uno de los cambios realizado
 
 Git es una herramienta que nos permite trabajar de forma individual y colaborativa. Normalmente en un proyecto real no trabaja un único desarrollador en la codificación de un sistema informático, normalmente van a existir varias desarrolladores.
 
-No seguir un estándar a la hora de escribir los mensajes de un commit es un problema común del trabajo colaborativo en git. Debido a que cada persona tiene una forma particular de describir los commits, se acaba obteniendo un historial de cambios con una estructura inconsistente. En consecuencia, esta práctica degenera la calidad del código ya que es mas difícil de comprender los cambios generados. (Todos los miembros del equipo, MANTENIBILIDAD)
+No seguir un estándar a la hora de escribir los mensajes de un commit es un problema común del trabajo colaborativo. Debido a que cada persona tiene una forma particular de describir los commits, se acaba obteniendo un historial de cambios con una estructura inconsistente. En consecuencia, esta práctica degenera la calidad del código ya que es mas difícil de comprender los cambios generados. (MANTENIBILIDAD)
 
 Por otro lado seguir un estándar a la hora de describir un commit es muy útil tanto para las personas como para las máquinas. Si los commits siempre van a estar descritos de forma estandarizada, se pueden generar herramientas que automaticen acciones basándose en la estructura de los commits. Como por ejemplo herramientas de análisis del histórico de cambios, cambios automáticos en ficheros control de versiones, etc.
+
+### Para evitar estos problemas se ha propuesto utilizar el estándar de conventional commits:
  
